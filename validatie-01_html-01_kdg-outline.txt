@@ -1,0 +1,21 @@
+=== HTML_Geldige Document Outline ===
+*** Document outline ***
+html/producten/productdetail_gamingpc1.html
+	[Outline] Untitled: 18; 34; 46
+	[Outline] LevelConflict: 15
+html/producten/productdetail_playstation.html
+	[Outline] Untitled: 18; 34; 45
+html/producten/productdetail_xbox.html
+	[Outline] Untitled: 18; 34; 45
+index.html
+	[Outline] Untitled: 17
+=== HTML_Geldige Document Outline ===
+*** Document outline ***
+html/producten/productdetail_gamingpc1.html
+	[Outline] Untitled: 18; 34; 45
+html/producten/productdetail_playstation.html
+	[Outline] Untitled: 18; 34; 45
+html/producten/productdetail_xbox.html
+	[Outline] Untitled: 18; 34; 45
+index.html
+	[Outline] Untitled: 17

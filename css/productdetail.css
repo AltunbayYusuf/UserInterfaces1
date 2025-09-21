@@ -1,0 +1,59 @@
+/* Breadcrumbs */
+.breadcrumbs {
+    display: none; /* Maakt de breadcrumbs onzichtbaar */
+}
+
+.breadcrumbs ol {
+    list-style: none;
+    padding: 0;
+    display: flex;
+}
+
+.breadcrumbs ol li {
+    margin-right: 5px;
+}
+
+.breadcrumbs ol li a {
+    text-decoration: none;
+    color: #d14ffc;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.breadcrumbs ol li a:hover {
+    color: #761596;
+}
+
+/* Product detail layout */
+.product-details {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.product-details img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.product-info {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.product-info h3 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.product-info p {
+    margin: 10px 0;
+}
+
+/* Verberg de koptekst 'Afbeelding' en vergelijkbare koppen */
+.product-details section h3 {
+    display: none; /* Verbergt de tekst 'Afbeelding' */
+}

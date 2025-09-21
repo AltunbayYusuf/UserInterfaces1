@@ -1,0 +1,89 @@
+/* Algemene opmaak voor de productenpagina */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #1b0123;
+}
+
+/* Header en navigatie */
+header, nav, footer {
+    background-color: #1a1a4b;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+}
+
+nav ul li {
+    margin-right: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    background-color: #d14ffc;
+    border-radius: 5px;
+}
+
+/* Filter sectie links, nu dunner */
+.filter-section {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    max-width: 250px; /* Filter sectie dunner maken */
+}
+
+.filter-section h3, .filter-section h4 {
+    color: #1a1a4b;
+}
+
+/* Producten layout */
+.product-row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 producten per rij */
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Card voor elk product */
+.product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%; /* Schaal de afbeeldingen kleiner */
+    height: auto;
+}
+
+.product-card h5 {
+    font-size: 1em;
+    color: #1b0123;
+    margin: 10px 0;
+}
+
+.product-card p {
+    color: #d14ffc;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
